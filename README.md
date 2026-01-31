@@ -1,15 +1,15 @@
-# 🎨 Box Shadow Generator
+# 🔲 Box Shadow Generator
 
 Aplicação Front-End desenvolvida para gerar sombras CSS de forma visual e interativa. O projeto permite ajustar os principais parâmetros do `box-shadow` em tempo real, facilitando a criação e reutilização de estilos de sombra em interfaces modernas.
 
-O projeto foi desenvolvido utilizando Next.js e React, com gerenciamento de estado para controle dos parâmetros da sombra e CSS para aplicação visual em tempo real, garantindo uma experiência interativa e responsiva.
+Desenvolvido com Next.js e React, o projeto utiliza gerenciamento de estado para controlar os parâmetros da sombra e CSS para aplicar as alterações visualmente em tempo real, garantindo uma experiência interativa e responsiva.
 
 ---
 
 ## 🖥️ Demonstração
 
-🔗 **Site online:** _(adicione aqui o link do deploy)_  
-🔗 **Repositório:** _(adicione aqui o link do GitHub)_
+🔗 **Site online:** https://box-shadow-generator-seven.vercel.app/  
+🔗 **Repositório:** https://github.com/mellacer/Box-Shadow-Generator
 
 ---
 
@@ -63,10 +63,10 @@ A interface foi projetada para se adaptar a diferentes tamanhos de tela, garanti
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/nome-do-repositorio
+git clone https://github.com/mellacer/Box-Shadow-Generator
 
 # Acesse a pasta do projeto
-cd nome-do-repositorio
+cd Box-Shadow-Generator
 
 # Instale as dependências
 npm install
