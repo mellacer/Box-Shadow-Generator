@@ -149,3 +149,87 @@ h1 {
     }
   }
 }
+
+@media (max-width: 1000px) {
+  body {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .container {
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    gap: 24px;
+    padding: 16px;
+  }
+
+  .result {
+    order: 1;
+    width: 100% !important;
+    height: auto;
+    padding: 20px;
+  }
+
+  .output-box {
+    width: 180px;
+    height: 180px;
+  }
+
+  .code-output {
+    width: 100%;
+    max-width: 100%;
+    font-size: 0.8rem;
+  }
+
+  .controls {
+    order: 2;
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 500px) {
+  body {
+    display: block;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 100%;
+    min-height: 100vh;
+    border-radius: 0;
+    padding: 16px;
+    gap: 24px;
+  }
+
+  .result {
+    width: 100%;
+    height: auto;
+    padding: 16px;
+  }
+
+  .output-box {
+    width: 200px;
+    height: 200px;
+  }
+
+  .code-output {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    font-size: 0.75rem;
+  }
+
+  .controls {
+    width: 100%;
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}

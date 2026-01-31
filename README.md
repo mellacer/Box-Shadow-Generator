@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎨 Box Shadow Generator
 
-## Getting Started
+Aplicação Front-End desenvolvida para gerar sombras CSS de forma visual e interativa. O projeto permite ajustar os principais parâmetros do `box-shadow` em tempo real, facilitando a criação e reutilização de estilos de sombra em interfaces modernas.
 
-First, run the development server:
+O projeto foi desenvolvido utilizando Next.js e React, com gerenciamento de estado para controle dos parâmetros da sombra e CSS para aplicação visual em tempo real, garantindo uma experiência interativa e responsiva.
+
+---
+
+## 🖥️ Demonstração
+
+🔗 **Site online:** _(adicione aqui o link do deploy)_  
+🔗 **Repositório:** _(adicione aqui o link do GitHub)_
+
+---
+
+## 📸 Preview
+
+![Preview do projeto](./public/image.png)
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- Next.js
+- React
+- JavaScript
+- CSS3
+- React Icons
+
+---
+
+## ✨ Funcionalidades & Destaques
+
+- Ajuste em tempo real dos valores de `box-shadow`
+- Controles para deslocamento horizontal e vertical
+- Configuração de blur, spread, cor e opacidade
+- Opção de sombra interna (**inner shadow**)
+- Visualização instantânea do resultado aplicado ao elemento
+- Geração automática do código CSS
+- Botão para copiar o código gerado para a área de transferência
+
+---
+
+## 🎯 Objetivo do Projeto
+
+Este projeto foi desenvolvido com o objetivo de:
+
+- Praticar o uso de **React com gerenciamento de estado**
+- Trabalhar com inputs controlados e atualização dinâmica da interface
+- Aplicar estilos CSS de forma reativa
+- Criar ferramentas visuais voltadas à produtividade no Front-End
+- Desenvolver uma interface clara, funcional e fácil de usar
+
+---
+
+## 📱 Responsividade
+
+A interface foi projetada para se adaptar a diferentes tamanhos de tela, garantindo uma boa experiência tanto em dispositivos móveis quanto em desktops.
+
+---
+
+## 🚀 Execução do Projeto
 
 ```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/nome-do-repositorio
+
+# Acesse a pasta do projeto
+cd nome-do-repositorio
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
